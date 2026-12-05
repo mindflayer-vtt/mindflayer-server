@@ -1,3 +1,10 @@
+## [0.4.3](https://github.com/mindflayer-vtt/mindflayer-server/compare/v0.4.2...v0.4.3) (2026-12-05)
+
+
+### Bug Fixes
+
+* refresh server transitive dependencies for production audit ([cecf286](https://github.com/mindflayer-vtt/mindflayer-server/commit/cecf286a9efcd741f44946c35f43b20126fa391d))
+
 ## [0.4.2](https://github.com/mindflayer-vtt/mindflayer-server/compare/v0.4.1...v0.4.2) (2026-09-27)
 
 ### Bug Fixes
